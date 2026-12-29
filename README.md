@@ -1,6 +1,6 @@
 # Hi, I'm Mithurshan Uthayakumar 👋
 
-**Cyber Security student at Miami Dade College** in Miami, Florida, seeking a cyber security internship.
+**CompTIA Network+ certified Cyber Security student at Miami Dade College** in Miami, Florida, seeking a cyber security internship.
 
 I build practical security tools to learn how networks really work — and to show it.
 
@@ -18,6 +18,7 @@ A network traffic analyzer written in pure Python (no dependencies), built and t
 
 ## 🛠️ Skills
 
+- **Certification:** CompTIA Network+
 - **Security:** network traffic analysis, packet analysis (PCAP), Kali Linux, Wireshark concepts, security alerting
 - **Programming:** Python
 - **Tools:** Git, GitHub, Linux, SQLite
